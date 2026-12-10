@@ -12,16 +12,22 @@ placeholder credentials — nothing here targets real systems.
 
 | CVE | Title | Severity | Credit |
 | --- | --- | --- | --- |
+| [CVE-2026-145523](CVE-2026-145523/) | Kunena: Stored XSS via [soundcloud] BBCode Tag | 8.6 High (CVSS 4.0) | Finder (sole credit) |
 | [CVE-2026-146588](CVE-2026-146588/) | node-fetch: Credential Exposure via Cross-Port Redirect | 8.2 High (CVSS 4.0) | Finder (with a co-finder) |
 | [CVE-2026-136378](CVE-2026-136378/) | HikaShop: Open Redirect via Bypass of Redirect URL Validation | 5.1 Medium (CVSS 4.0) | Finder (sole credit) |
 
-Each folder is self-contained: a technical write-up (`README.md`), a
-timeline, official references, and a reproducible proof of concept.
+Each folder is self-contained: a technical write-up (`README.md`),
+official references, and a reproducible proof of concept.
 
 ## Repository layout
 
 ```
 .
+├── CVE-2026-145523/
+│   ├── README.md          # write-up
+│   ├── paper/             # full technical paper (.md and .pdf)
+│   └── poc/
+│       └── kunena-xss-demo.html  # stored XSS demo (local lab only)
 ├── CVE-2026-146588/
 │   ├── README.md          # write-up: root cause, impact, mitigation
 │   └── poc/
