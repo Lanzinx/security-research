@@ -14,6 +14,7 @@ placeholder credentials — nothing here targets real systems.
 | --- | --- | --- | --- |
 | [CVE-2026-145523](CVE-2026-145523/) | Kunena: Stored XSS via [soundcloud] BBCode Tag | 8.6 High (CVSS 4.0) | Finder (sole credit) |
 | [CVE-2026-146588](CVE-2026-146588/) | node-fetch: Credential Exposure via Cross-Port Redirect | 8.2 High (CVSS 4.0) | Finder (with a co-finder) |
+| [CVE-2026-152632](CVE-2026-152632/) | PB Integrações: Missing Authorization via editSubscriptionAction | 7.1 High (CVSS 4.0) | Finder (sole credit) |
 | [CVE-2026-136378](CVE-2026-136378/) | HikaShop: Open Redirect via Bypass of Redirect URL Validation | 5.1 Medium (CVSS 4.0) | Finder (sole credit) |
 
 Each folder is self-contained: a technical write-up (`README.md`),
@@ -33,6 +34,8 @@ official references, and a reproducible proof of concept.
 │   └── poc/
 │       ├── poc.mjs        # self-contained PoC (Node.js, local only)
 │       └── package.json   # pins node-fetch@3.3.2 (vulnerable)
+├── CVE-2026-152632/
+│   └── README.md          # write-up
 ├── CVE-2026-136378/
 │   ├── README.md          # write-up
 │   ├── paper/             # full technical paper (EN + PT-BR, .md and .pdf)
